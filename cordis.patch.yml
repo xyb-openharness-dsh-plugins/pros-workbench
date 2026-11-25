@@ -1,0 +1,5 @@
+- insert:
+    - id: pros-main
+      name: "@xyb-community/pros-workbench"
+      config:
+        root: !!js dshHomePath('pros')
