@@ -1,0 +1,70 @@
+{
+  "disease": "PIK3CA-Related Overgrowth Spectrum (PROS)",
+  "diseaseZh": "PIK3CA 相关过度生长综合征",
+  "source": "ClinicalTrials.gov API v2",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T11:17:29.826Z",
+  "recordCount": 56,
+  "dbCount": 56,
+  "chinaSiteCount": 11,
+  "sourceStatusRows": 7,
+  "queries": [
+    {
+      "query": "PIK3CA-Related Overgrowth Spectrum",
+      "source_id": "ctgov-pros",
+      "state": "ok",
+      "total_count": 17,
+      "fetched_count": 17
+    },
+    {
+      "query": "CLOVES Syndrome",
+      "source_id": "ctgov-cloves",
+      "state": "ok",
+      "total_count": 6,
+      "fetched_count": 6
+    },
+    {
+      "query": "Klippel-Trenaunay Syndrome",
+      "source_id": "ctgov-kts",
+      "state": "ok",
+      "total_count": 32,
+      "fetched_count": 32
+    },
+    {
+      "query": "PIK3CA Overgrowth / Vascular Malformation",
+      "source_id": "ctgov-pik3ca-overgrowth",
+      "state": "ok",
+      "total_count": 24,
+      "fetched_count": 24
+    },
+    {
+      "query": "Vascular Malformations + Sirolimus",
+      "source_id": "ctgov-sirolimus-vm-lm",
+      "state": "ok",
+      "total_count": 32,
+      "fetched_count": 32
+    },
+    {
+      "query": "Lymphatic Malformations (Targeted/Sclerotherapy)",
+      "source_id": "ctgov-lm",
+      "state": "ok",
+      "total_count": 41,
+      "fetched_count": 40
+    },
+    {
+      "query": "Venous Malformations (Targeted/Sclerotherapy/LIC)",
+      "source_id": "ctgov-vm",
+      "state": "ok",
+      "total_count": 21,
+      "fetched_count": 21
+    }
+  ],
+  "files": {
+    "trials.jsonl": {
+      "sha256": "363220b88cc9a00d9ab0e8a9e20e76a415e0414205c980423da97babede09375"
+    },
+    "trials.sqlite": {
+      "sha256": "82a2626bac167e5ea400d0960729520a6022904c6e2bfca76c9ce4ee47cecb44"
+    }
+  }
+}

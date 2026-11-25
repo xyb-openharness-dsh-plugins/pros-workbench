@@ -2,7 +2,25 @@
 
 面向 PIK3CA 相关过度生长综合征（PROS · 小增宝 ProsPal · 罕见病 #61 / 国家目录 #360）患者与照护者的本机优先工作台：CLOVES/KTS/MCAP 临床谱系与组织嵌合 PIK3CA 突变记录、MRI 靶病灶体积/肢体周径差/D-二聚体/空腹血糖/HbA1c 等 4 组 8 项指标与一图秀、Alpelisib (Vijoice)/Sirolimus/硬化栓塞治疗历程与高血糖/血栓防线专护
 
-这是接入骨架，尚未实现真实业务。初始化后先将 [项目设计提示词](docs/DESIGN-PROMPT.md) 交给当前Agent；它应展示实际路径并以已有用户/场景/流程素材对齐设计者、研究与取舍原则。癌种项目另有 [完整专用提示词](prompts/NEW-CANCER-WORKBENCH.md)。需求见 [BRIEF](docs/BRIEF.md)，规格见 [SPEC](docs/SPEC.md)，任务见 [TASKS](docs/TASKS.md)；先读 [AGENTS](AGENTS.md)。CLI输出交接与首问，实际对话由Agent接续。
+这是本机优先的 **PIK3CA 相关过度生长综合征（PROS · 小增宝 ProsPal · 中国《第二批罕见病目录》第 61 号 / ORPHA:530313）** 患者与照护者工作台。核心规格见 [CLINICAL_SPEC](docs/CLINICAL_SPEC.md) 与 [SPEC](docs/SPEC.md)。
+
+## 疾病概要
+
+### 1. 定义
+
+PIK3CA 相关过度生长综合征（PROS）是由胚胎期体细胞发生 `PIK3CA` 嵌合激活突变驱动的先天性或幼年起病罕见谱系疾病（涵盖 CLOVES、KTS、MCAP、FAO、FIL、HHML、FAVA/巨指趾），常需对受累组织或囊液 cfDNA 行高深度 NGS/ddPCR 检出突变与 VAF %。
+
+### 2. 医学资料规范和指南情况
+
+对齐 [NCBI GeneReviews (NBK153722)](https://www.ncbi.nlm.nih.gov/books/NBK153722/)、[FDA Vijoice (NDA 215039)](https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&varApplNo=215039)、[ISSVA 分类](https://www.issva.org/classification)、[NCI CTCAE v5.0](https://ctep.cancer.gov/protocoldevelopment/electronic_applications/docs/CTCAE_v5_Quick_Reference_5x7.pdf) 与 [Orphanet (ORPHA:530313)](https://www.orpha.net/en/disease/detail/530313)。
+
+### 3. 目前治疗全景概要
+
+涵盖选择性 PI3Kα 抑制剂（Alpelisib / Vijoice）、mTOR 抑制剂（西罗莫司 TDM）、超声/DSA 引导硬化栓塞、外科分期减容矫形、梯度压力治疗与 LIC 抗凝（LMWH/DOAC）及预防性二甲双胍。**以上是文献与指南里列出的手段类别，按受累器官与病情轻重排列，不代表任何一项适合你。选哪一个，这一句需要问你的医生。**
+
+### 4. 发展趋势
+
+2022-04 FDA 加速批准 Alpelisib（Vijoice）用于 ≥2 岁重度 PROS；2023-09 纳入中国《第二批罕见病目录》第 61 号；截至 2026-11-25，本台实采 ClinicalTrials.gov API v2 并清洗入库 56 条 PROS 及脉管畸形研究（含中国及港澳台中心 11 条）。
 
 ## 开发顺序
 
